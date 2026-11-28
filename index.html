@@ -16,6 +16,12 @@
         <span class="brand-mark" aria-hidden="true">✳</span>
         <span>Le Système solaire</span>
       </a>
+      
+    <!-- MENU BUTTON -->
+      <button class="menu-toggle" id="menuToggle"
+          aria-label="Ouvrir le menu" aria-expanded="false"
+          aria-controls="navLinks">☰</button>
+      
       <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
         <a href="#accueil">Accueil</a>
         <a href="#soleil">Le Soleil</a>
@@ -33,7 +39,7 @@
         <div class="eyebrow">UN VOYAGE DANS L'ESPACE</div>
         <h1>Le Système solaire</h1>
         <p class="hero-subtitle">Explorez les merveilles de notre Système solaire.</p>
-        <a href="#introduction" class="btn btn-primary">Commencer l'exploration</a>
+        <a class="button" href="#introduction">Commencer l'exploration</a>
       </div>
     </section>
 
@@ -42,10 +48,11 @@
       <div class="section-inner reveal">
         <div class="eyebrow">NOTRE VOISINGAE COSMIQUE</div>
         <h2>Un système organisé autour du Soleil</h2>
+        
         <div class="intro-grid">
           <div class="intro-copy">
             <p>
-              Le Système solaire est notre environnement cosmique. Il se situe dans la galaxie de la Voie lactée et s’est formé il y a environ <b>4,6 milliards d’années.</b>
+              Le Système solaire est notre environnement cosmique. Il se situe dans la galaxie de la Voie lactée et s’est formé il y a environ<b>4,6 milliards d’années.</b>
               Au centre du système se trouve le Soleil, une étoile autour de laquelle gravitent huit planètes, ainsi que de nombreux autres objets célestes.
             </p>
           </div>
@@ -62,10 +69,8 @@
 
     <!-- VIDÉO -->
     <section class="section video-section">
-      <p class="section-subtitle">Le Système solaire expliqué simplement en 4 minutes</p>
-
       <div role="region" aria-labelledby="video-title">
-        <h3 id="video-title" class="sr-only">Documentaire vidéo</h3>
+        <h3 id="video-title" class="sr-only">Le Système solaire expliqué simplement en 4 minutes</h3>
         <div style="text-align: center;">
 
     <!-- LIEN DE LA VIDÉO-->
@@ -79,63 +84,64 @@
       </figure>
 
     <!-- Description -->
-      <p id="video-desc" class="sr-only"> Documentaire éducatif de 4 minutes présentant notre Système solaire.<br>Nat Geo France, Tout comprendre sur : le système solaire, 16 juin 2019, YouTube.<br></p>
-      <p style="text-align: center; color: #ffffff; margin-top: 1rem; font-size: 0.9rem;">🎬 Documentaire sous-titré</p>
+      <p id="video-desc" class="sr-only"><i>Nat Geo France, Tout comprendre sur : le système solaire, 16 juin 2019, YouTube.</i></p>
+      <p style="text-align: center; color: #ffffff; margin-top: 1rem; font-size: 1rem;">🎬 Documentaire sous-titré</p>
       </div>
     </div>
   </section>
 
     <!-- LE SOLEIL -->
     <section class="section soleil" id="soleil">
-      <div class="section-inner sun-content reveal">
-        <div class="eyebrow">AU COEUR DE NOTRE SYTÈME</div>
-        <h2>Le Soleil</h2>
-        <p class="section-subtitle">Une étoile au centre du Système solaire</p>
-
-        <div class="sun-grid">
-          <div>
-            <p>
-              Le Soleil est l’étoile du Système solaire. Il contient à lui seul la très grande majorité de la masse du système, ce qui lui permet d’exercer une force gravitationnelle considérable sur les objets qui l’entourent.
-            </p>
-            <p>
-              Son diamètre est d’environ <b>1,4 million de kilomètres</b>, soit près de 109 fois celui de la Terre.
-            </p>
-          </div>
-          <div>
-            <p>
-              Le Soleil est principalement composé d’hydrogène et d’hélium. Dans son cœur, la température et la pression sont suffisamment importantes pour permettre la fusion nucléaire : des noyaux
-              d’hydrogène se transforment progressivement en hélium et libèrent une énorme quantité d’énergie.
-            </p>
-            <p>
-              Cette énergie se propage ensuite dans l’espace sous forme de lumière et de rayonnement.
-            </p>
-          </div>
-        </div>
-
-        <div class="fact-panel">
-          <h3>Pourquoi le Soleil est-il important ?</h3>
+      <div class="eyebrow">AU COEUR DE NOTRE SYTÈME</div>
+      <h2>Le Soleil</h2>
+      <p class="section-subtitle">Une étoile au centre du Système solaire</p>
+      
+      <div class="sun-grid">
+        <div>
           <p>
-            Le Soleil fournit à la Terre l’énergie nécessaire à la plupart des phénomènes qui permettent la vie. Sa lumière chauffe la surface terrestre et participe au fonctionnement du climat et du cycle de l’eau.
+            Le Soleil est l’étoile du Système solaire. Il contient à lui seul la très grande majorité de la masse du système, ce qui lui permet d’exercer une force gravitationnelle considérable sur les objets qui l’entourent.
           </p>
           <p>
-            Sa gravité joue également un rôle essentiel : elle maintient les planètes et de nombreux autres objets sur leurs orbites.
+            Son diamètre est d’environ <b>1,4 million de kilomètres</b>, soit près de 109 fois celui de la Terre.
           </p>
-          <p><strong>Sans le Soleil, le Système solaire tel que nous le connaissons n’existerait pas.</strong></p>
         </div>
+        
+        <div>
+          <p>
+            Le Soleil est principalement composé d’hydrogène et d’hélium. Dans son cœur, la température et la pression sont suffisamment importantes pour permettre la fusion nucléaire : des noyaux
+            d’hydrogène se transforment progressivement en hélium et libèrent une énorme quantité d’énergie.
+          </p>
+          <p>
+            Cette énergie se propage ensuite dans l’espace sous forme de lumière et de rayonnement.
+          </p>
+        </div>
+      </div>
 
-        <div class="facts-strip">
-          <div class="fact">
-            <strong>1,4 million km</strong>
-            <span>Diamètre approximatif</span>
-          </div>
-          <div class="fact">
-            <strong>4,57 milliards</strong>
-            <span>Années d'existence</span>
-          </div>
-          <div class="fact">
-            <strong>Hydrogène</strong>
-            <span>Principal constituant</span>
-          </div>
+      <div class="fact-panel">
+        <h3>Pourquoi le Soleil est-il important ?</h3>
+        <p>
+          Le Soleil fournit à la Terre l’énergie nécessaire à la plupart des phénomènes qui permettent la vie. Sa lumière chauffe la surface terrestre et participe au fonctionnement du climat et du cycle de l’eau.
+        </p>
+        <p>
+          Sa gravité joue également un rôle essentiel : elle maintient les planètes et de nombreux autres objets sur leurs orbites.
+        </p>
+        <p><strong>Sans le Soleil, le Système solaire tel que nous le connaissons n’existerait pas.</strong></p>
+      </div>
+
+      <div class="facts-strip">
+        <div class="fact">
+          <strong>1,4 million km</strong>
+          <span>Diamètre approximatif</span>
+        </div>
+        
+        <div class="fact">
+          <strong>4,57 milliards</strong>
+          <span>Années d'existence</span>
+        </div>
+        
+        <div class="fact">
+          <strong>Hydrogène</strong>
+          <span>Principal constituant</span>
         </div>
       </div>
     </section>
