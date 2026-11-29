@@ -42,7 +42,7 @@ a:hover {
 }
 
 p {
-    color: var(--muted);
+    color: var(--white);
     margin-bottom: 16px;
 }
 
@@ -156,8 +156,8 @@ h3 {
     text-align: center;
 
     background:
-        linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.75)),
-        url("assets/espace.jpg") center / cover no-repeat;
+        linear-gradient(rgba(8, 11, 18, 0.45), rgba(8, 11, 18, 0.70)),
+        url("assets/space.jpg") center / cover no-repeat;
 }
 
 .hero-content {
@@ -608,6 +608,127 @@ details p {
     display: inline-block;
     margin-top: 10px;
     font-weight: bold;
+}
+
+/* GLOSSAIRE */
+.glossary-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.glossary-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.glossary-heading h1,
+.glossary-heading h2 {
+    text-align: center;
+}
+
+/* Deux colonnes */
+.glossary-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    text-align: left;
+    align-items: start;
+}
+
+/* Titres des catégories */
+.glossary-category {
+    text-align: left;
+    padding: 25px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.glossary-category h3 {
+    color: var(--gold);
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+/* Afficher les définitions sans bouton repliable */
+.glossary-category details {
+    margin: 0;
+    padding: 15px 0;
+    background: transparent;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+}
+
+.glossary-category summary {
+    display: none;
+}
+
+.glossary-category details p {
+    display: block;
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* Bouton de retour */
+.glossary-return {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+/* DOCUMENTATION */
+.documentation-content {
+    max-width: 950px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.documentation-content .documentation-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.documentation-content .format {
+    margin-bottom: 35px;
+    color: var(--muted);
+}
+
+/* Espacement des sources */
+
+.csl-bib-body {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.csl-entry {
+    margin-bottom: 22px;
+    padding: 18px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+/* Bouton de retour */
+
+.documentation-return {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+/* Version téléphone */
+
+@media (max-width: 700px) {
+    .glossary-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .glossary-heading {
+        margin-bottom: 30px;
+    }
 }
 
 /* FOOTER */
