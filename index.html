@@ -452,25 +452,53 @@
 
   <!-- BOUTON MENU -->
     <script>
-        const menuToggle = document.getElementById("menuToggle");
-        const navLinks = document.getElementById("navLinks");
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
 
-        menuToggle.addEventListener("click", function () {
-            navLinks.classList.toggle("open");
-
-            const isOpen = navLinks.classList.contains("open");
-
-            menuToggle.setAttribute("aria-expanded", isOpen);
-            menuToggle.textContent = isOpen ? "✕" : "☰";
+      menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+        
+        const isOpen = navLinks.classList.contains("open");
+        
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+      });
+      
+      navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.textContent = "☰";
         });
+      });
 
-        navLinks.querySelectorAll("a").forEach(function (link) {
-            link.addEventListener("click", function () {
-                navLinks.classList.remove("open");
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.textContent = "☰";
-            });
+  <!-- BOUTON PLANÈTES -->
+      const filterButtons = document.querySelectorAll(".filter-button");
+      const rockyGrid = document.querySelector(".rocky-grid");
+      const gasGrid = document.querySelector(".gas-grid");
+      
+      gasGrid.style.display = "none";
+      
+      filterButtons.forEach(function(button) {
+        button.addEventListener("click", function() {
+          
+          const filter = button.dataset.filter;
+
+          if (filter === "rocky") {
+            rockyGrid.style.display = "grid";
+            gasGrid.style.display = "none";
+          } else {
+            rockyGrid.style.display = "none";
+            gasGrid.style.display = "grid";
+          }
+        
+          filterButtons.forEach(function(btn) {
+            btn.classList.remove("active");
+          });
+        
+          button.classList.add("active");
         });
+      });
     </script>
   </body>
 </html>
