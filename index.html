@@ -149,7 +149,6 @@
     <!-- LES PLANÈTES -->
     <section class="section planets" id="planetes">
       <div class="section-inner">
-        <div class="section-heading reveal">
           <div class="eyebrow">HUIT MONDES À DÉCOUVRIR</div>
           <h2>Les planètes</h2>
           <p>
@@ -157,11 +156,17 @@
           </p>
         </div>
 
-        <button class="category-btn active" data category="rocheuses">Rocheuses</button>
-        <button class="category-btn active" data category="géantes">Géantes</button>
+    <!-- FILTRES -->
+        <input type="radio" name="planet-filter" id="filter-rocky" checked>
+        <input type="radio" name="planet-filter" id="filter-gas">
+
+        <div class="planet-switch">
+          <label for="filter-rocky">Planètes rocheuses</label>
+          <label for="filter-gas">Planètes géantes</label>
+        </div>
 
     <!-- PLANÈTES ROCHEUSES -->
-        <div class="planet-grid">
+        <div class="planet-grid rocky-grid">
           <article class="planet-card">
             <div class="planet-image mercury" role="img" aria-label="Mercure"></div>
             <div class="card-content">
@@ -177,7 +182,8 @@
               </dl>
               <details>
                 <summary>Voir plus</summary>
-                <p>Les températures sur Mercure peuvent donc être très différentes entre le jour et la nuit.</p>
+                <p>Les températures sur Mercure peuvent donc être très différentes entre le jour et la nuit.
+                </p>
               </details>
             </div>
           </article>
@@ -203,7 +209,7 @@
           </article>
 
           <article class="planet-card">
-            <div class="planet-image venus" role="img" aria-label="Vénus"></div>
+            <div class="planet-image earth" role="img" aria-label="Terre"></div>
             <div class="card-content">
               <p class="tag">03 / LA PLANÈTE BLEUE</p>
               <h3>Terre</h3>
@@ -224,7 +230,7 @@
           </article>
 
           <article class="planet-card">
-            <div class="planet-image venus" role="img" aria-label="Vénus"></div>
+            <div class="planet-image mars" role="img" aria-label="Mars"></div>
             <div class="card-content">
               <p class="tag">04 / LA PLANÈTE ROUGE</p>
               <h3>Mars</h3>
@@ -243,10 +249,12 @@
               </details>
             </div>
           </article>
+        </div>
          
     <!-- LES PLANÈTES GÉANTES-->
+        <div class="planet-grid gas-grid">
           <article class="planet-card">
-            <div class="planet-image venus" role="img" aria-label="Vénus"></div>
+            <div class="planet-image jupiter" role="img" aria-label="Jupiter"></div>
             <div class="card-content">
               <p class="tag">05 / LA GÉANTE GAZEUSE</p>
               <h3>Jupiter</h3>
@@ -267,7 +275,7 @@
           </article>
 
           <article class="planet-card">
-            <div class="planet-image venus" role="img" aria-label="Vénus"></div>
+            <div class="planet-image saturn" role="img" aria-label="Saturne"></div>
             <div class="card-content">
               <p class="tag">06 / LE SEIGNEUR DES ANNEAUX</p>
               <h3>Saturne</h3>
@@ -288,7 +296,7 @@
           </article>
 
           <article class="planet-card">
-            <div class="planet-image venus" role="img" aria-label="Vénus"></div>
+            <div class="planet-image uranus" role="img" aria-label="Uranus"></div>
             <div class="card-content">
               <p class="tag">07 / LA PLANÈTE COUCHÉE</p>
               <h3>Uranus</h3>
@@ -308,7 +316,7 @@
           </article>
 
           <article class="planet-card">
-            <div class="planet-image venus" role="img" aria-label="Vénus"></div>
+            <div class="planet-image neptune" role="img" aria-label="Neptune"></div>
             <div class="card-content">
               <p class="tag">08 / LA GÉANTE VENTEUSE</p>
               <h3>Neptune</h3>
@@ -323,7 +331,8 @@
               </dl>
               <details>
                 <summary>Voir plus</summary>
-                  <p>En raison de sa grande distance, elle reçoit beaucoup moins d’énergie du Soleil que la Terre.</p>
+                  <p>En raison de sa grande distance, elle reçoit beaucoup moins d’énergie du Soleil que la Terre.
+                  </p>
               </details>
             </div>
           </article>
@@ -336,7 +345,7 @@
         <h2>Pluton</h2>
         <p>Pluton est une planète naine et non l’une des huit planètes.</p>
         <div class="info-card">
-          <div class="pluto-picture" role="img" aria-label="Illustration stylisée de Pluto">
+          <div class="pluto-picture" role="img" aria-label="Pluton">
         </div>
 
         <p class="image-legend">
@@ -359,11 +368,45 @@
         </details>
       </div>
     </section>
+
+    <! -- EXPLOREZ PLUS -->
+    <section class="section explore" id=Explore">
+      <p class="eyebrow">POUR ALLER PLUS LOIN</p>
+      <h2>Explorer plus</h2>
+      <p class="documentation-intro">
+        Continuez votre exploration avec des ressources scientifiques et éducatives consacrées au Soleil, aux planètes et à l’Univers.
+      </p>
+
+      <! -- LIENS DE SITE WEB -->
+      <div class="resource-grid">
+          <article class="resource-card">
+            <div class="resource-icon" aria-hidden="true">✦</div>
+            <h3>NASA Solar System</h3>
+            <p>
+              Découvrez les missions spatiales, les planètes, les lunes
+              et les dernières découvertes du Système solaire.
+            </p>
+            <a href="https://science.nasa.gov/solar-system/" target="_blank" rel="noopener noreferrer">
+              Explorer la NASA ↗
+            </a>
+          </article>
+
+        <article class="resource-card">
+            <div class="resource-icon" aria-hidden="true">⌘</div>
+            <h3>Observatoire de Paris</h3>
+            <p>
+              Approfondissez vos connaissances en astronomie
+              grâce à une institution scientifique française.
+            </p>
+            <a href="https://observatoiredeparis.psl.eu" target="_blank" rel="noopener noreferrer">
+              Découvrir l'observatoire ↗
+            </a>
+        </article>
+      </div>
+    </section>
   </main>
 
   <!-- FOOTER -->
-  <footer class="site-footer">
-    <a class="brand" href="#accueil">LE SYSTÈME SOLAIRE</a>
-    </footer>
+  
   </body>
 </html>
