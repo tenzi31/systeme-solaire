@@ -138,13 +138,40 @@
       </div>
     </main>
     
-    <footer class="site-footer">
+    <!-- FOOTER -->
+     <footer class="site-footer">
+  
      <!-- Mention légales du site, ouvre un lien vers un pdf -->
       <a href="" target="_blank" class="footer-link">Mention légales</a>
+       
      <!-- CONTACT -->
-      <a href="mailto:tsawa75@gmail.com"?Subject=Hello%20again" target="_top>">Contact</a></p>
+     <a href="mailto:tenzi.tsawa@etu.univ-paris1.fr?subject=Hello%20again">Contact</a>
+       
       <p class="footer-title">LE SYSTÈME SOLAIRE</p>
       <p class="copyright">© 2026 Le Système solaire</p>
     </footer>
+
+  <!-- BOUTON MENU -->
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+        
+        const isOpen = navLinks.classList.contains("open");
+        
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+      });
+      
+      navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.textContent = "☰";
+        });
+      });
+    </script>
   </body>
 </html>  
