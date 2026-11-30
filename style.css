@@ -22,27 +22,45 @@ html {
 }
 
 body {
-    background-color: var(--black);
+   background: #080b12;
+    position: relative;
+    isolation: isolate;
+}
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+
+body::before {
     background-image:
         radial-gradient(2px 2px at 10% 20%, white 99%, transparent),
         radial-gradient(1px 1px at 30% 70%, white 99%, transparent),
         radial-gradient(2px 2px at 50% 40%, white 99%, transparent),
         radial-gradient(1px 1px at 75% 15%, white 99%, transparent),
         radial-gradient(2px 2px at 90% 80%, white 99%, transparent),
-        radial-gradient(1px 1px at 65% 90%, white 99%, transparent),
-        radial-gradient(1px 1px at 20% 85%, #f5c66b 99%, transparent);
-    background-size:
-        350px 350px,
-        280px 280px,
-        400px 400px,
-        320px 320px,
-        450px 450px,
-        300px 300px,
-        380px 380px;
-    background-attachment: fixed;
-    color: var(--white);
-    font-family: "Montserrat", sans-serif;
-    line-height: 1.7;
+        radial-gradient(1px 1px at 65% 90%, white 99%, transparent);
+    background-size: 350px 350px;
+    opacity: 0.7;
+}
+
+body::after {
+    background-image:
+        radial-gradient(1px 1px at 20% 30%, #f5c66b 99%, transparent),
+        radial-gradient(2px 2px at 80% 60%, white 99%, transparent),
+        radial-gradient(1px 1px at 45% 85%, white 99%, transparent);
+    background-size: 250px 250px;
+    animation: twinkle 4s ease-in-out infinite alternate;
+    opacity: 0.5;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.2; }
+    to { opacity: 0.8; }
 }
 
 img {
@@ -265,8 +283,7 @@ h3 {
 
 .intro-copy strong { color: white; }
 
-.intro .button,
-.intro .btn {
+.intro a.button {
     display: table;
     margin: 30px auto 0;
     text-align: center;
