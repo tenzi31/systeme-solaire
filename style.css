@@ -321,8 +321,8 @@ h3 {
 
     background:
         linear-gradient(
-            rgba(0, 0, 0, 0.35)
-            rgba(0, 0, 0, 0.45)
+            rgba(0, 0, 0, 0.15),
+            rgba(0, 0, 0, 0.25)
         ),
         url("assets/soleil.jpg") center / cover no-repeat;
 
@@ -331,7 +331,7 @@ h3 {
 }
 
 .soleil h2 {
-    font-size: clamp(3rem, 6vw, 5.7rem);
+    font-size: clamp(14px, 1.25vw, 16px);
     margin-bottom: 13px;
     letter-spacing: -.055em;
 }
