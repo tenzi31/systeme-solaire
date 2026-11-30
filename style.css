@@ -414,19 +414,19 @@ h3 {
 }
 
 .card-content {
-    padding: 22px;
+    padding: 20px;
 }
 
 /* Images des planètes */
 .planet-image {
     width: 100%;
-    height: 190px;
+    height: 220px;
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
     background: var(--panel);
-    border-radius: 12px;
+    border-radius: 12px 12px 0 0;
 }
 
 .planet-image img {
