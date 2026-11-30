@@ -472,33 +472,39 @@
         });
       });
 
-  <!-- BOUTON PLANÈTES -->
+     <!-- BOUTON MENU -->
       document.addEventListener("DOMContentLoaded", function () {
-        const filterButtons = document.querySelectorAll(".filter-button");
+        
+        const rockyButton = document.querySelector('[data-filter="rocky"]');
+        const gasButton = document.querySelector('[data-filter="gas"]');
+
         const rockyGrid = document.querySelector(".rocky-grid");
         const gasGrid = document.querySelector(".gas-grid");
-      
-        if (!rockyGrid || !gasGrid || buttons.length === 0) return;
-      
-        function showPlanets(type) {
-          rockyGrid.style.display = type === "rocky" ? "grid" : "none";
-          gasGrid.style.display = type === "gas" ? "grid" : "none";
 
-          buttons.forEach(function (button) {
-              button.classList.toggle(
-                  "active",
-                  button.dataset.filter === type
-              );
-          });
-      }
-
-      buttons.forEach(function (button) {
-        button.addEventListener("click", function () {
-          showPlanets(button.dataset.filter);
+        if (!rockyButton || !gasButton || !rockyGrid || !gasGrid) {
+          console.error("Erreur : boutons ou grilles introuvables.");
+          return;
+        }
+        
+        rockyButton.addEventListener("click", function () {
+          rockyGrid.style.display = "grid";
+          gasGrid.style.display = "none";
+          
+          rockyButton.classList.add("active");
+          gasButton.classList.remove("active");
         });
-      });
-
-      showPlanets("rocky");
+        
+        gasButton.addEventListener("click", function () {
+          rockyGrid.style.display = "none";
+          gasGrid.style.display = "grid";
+          
+          gasButton.classList.add("active");
+          rockyButton.classList.remove("active");
+        });
+        
+        rockyGrid.style.display = "grid";
+        gasGrid.style.display = "none";
+      
       });
     </script>
   </body>
