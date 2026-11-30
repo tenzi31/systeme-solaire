@@ -433,6 +433,14 @@ h3 {
     margin-bottom: 30px;
 }
 
+.rocky-grid {
+    display: grid;
+}
+
+.gas-grid {
+    dispaly: none;
+}
+
 /* Cartes */
 .planet-card {
     min-width: 0;
@@ -685,7 +693,7 @@ details p {
     text-align: left;
 }
 
-/* Afficher les définitions sans bouton repliable */
+/* Définitions sans bouton repliable */
 .glossary-category details {
     margin: 0;
     padding: 15px 0;
@@ -756,7 +764,6 @@ details p {
 }
 
 /* Bouton de retour */
-
 .documentation-return {
     display: flex;
     justify-content: center;
