@@ -3,7 +3,7 @@
     --panel: #11141c;
     --panel2: #191f2b;
     --white: #f5f5f7;
-    --muted: #b6bdca;
+    --muted: ##cad0db;
     --gold: #f5c66b;
     --accent: #f5c66b;
     --line: rgba(245, 198, 107, 0.22);
@@ -22,45 +22,33 @@ html {
 }
 
 body {
-   background: #080b12;
+    background: #080b12;
     position: relative;
     isolation: isolate;
 }
 
-body::before,
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: -1;
-}
-
-body::before {
+body {
+    background-color: var(--black);
     background-image:
         radial-gradient(2px 2px at 10% 20%, white 99%, transparent),
         radial-gradient(1px 1px at 30% 70%, white 99%, transparent),
         radial-gradient(2px 2px at 50% 40%, white 99%, transparent),
         radial-gradient(1px 1px at 75% 15%, white 99%, transparent),
         radial-gradient(2px 2px at 90% 80%, white 99%, transparent),
-        radial-gradient(1px 1px at 65% 90%, white 99%, transparent);
-    background-size: 350px 350px;
-    opacity: 0.7;
-}
-
-body::after {
-    background-image:
-        radial-gradient(1px 1px at 20% 30%, #f5c66b 99%, transparent),
-        radial-gradient(2px 2px at 80% 60%, white 99%, transparent),
-        radial-gradient(1px 1px at 45% 85%, white 99%, transparent);
-    background-size: 250px 250px;
-    animation: twinkle 4s ease-in-out infinite alternate;
-    opacity: 0.5;
-}
-
-@keyframes twinkle {
-    from { opacity: 0.2; }
-    to { opacity: 0.8; }
+        radial-gradient(1px 1px at 65% 90%, white 99%, transparent),
+        radial-gradient(1px 1px at 20% 85%, #f5c66b 99%, transparent);
+    background-size:
+        350px 350px,
+        280px 280px,
+        400px 400px,
+        320px 320px,
+        450px 450px,
+        300px 300px,
+        380px 380px;
+    background-attachment: fixed;
+    color: var(--white);
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.7;
 }
 
 img {
@@ -178,8 +166,8 @@ h3 {
       transition: right .25s;
 }
 
-    .nav-links a:hover, .nav-links a.active { color: white; }
-    .nav-links a.active::after, .nav-links a:hover::after { right: 0; }
+.nav-links a:hover, .nav-links a.active { color: white; }
+.nav-links a.active::after, .nav-links a:hover::after { right: 0; }
 
 .menu-toggle {
     display: none;
@@ -590,12 +578,17 @@ details p {
     max-width: 850px;
 }
 
-.info-card {
-    margin-top: 30px;
-    padding: 15px;
+.pluto .info-card {
+    margin-top: 25px;
+    padding: 30px;
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 18px;
+}
+
+.pluto .info-card {
+    color: #ffffff;
+    line-height: 1.8;
 }
 
 .pluto-picture {
@@ -613,7 +606,7 @@ details p {
 }
 
 .image-legend {
-    text-align: right;
+    text-align: left;
     margin-top: 8px;
 }
 
@@ -660,7 +653,7 @@ details p {
 }
 
 .resource-card h3 {
-    color: var(--gold);
+    color: var(--white);
 }
 
 .resource-card a {
@@ -705,7 +698,7 @@ details p {
 }
 
 .glossary-category h3 {
-    color: var(--gold);
+    color: var(--white);
     margin-bottom: 25px;
     text-align: left;
 }
