@@ -661,12 +661,22 @@ details p {
 }
 
 .glossary-category summary {
+    display: block;
+    color: var(--gold);
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: default;
+    list-style: none;
+    margin-bottom: 8px;
+}
+
+.glossary-category summary::-webkit-details-marker {
     display: none;
 }
 
 .glossary-category details p {
     display: block;
-    margin: 0;
+    margin: 0 0 15px;
     color: var(--muted);
     line-height: 1.8;
 }
@@ -696,18 +706,18 @@ details p {
 }
 
 /* Espacement des sources */
-
 .csl-bib-body {
-    margin-top: 30px;
+    margin-top: 35px;
     text-align: left;
 }
 
 .csl-entry {
-    margin-bottom: 22px;
-    padding: 18px;
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 12px;
+    display: block;
+    margin-bottom: 25px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
     line-height: 1.8;
 }
 
