@@ -69,10 +69,6 @@
 
     <!-- VIDÉO -->
     <section class="section video-section">
-      <div role="region" aria-labelledby="video-title">
-        <h3 id="video-title" class="sr-only">Le Système solaire expliqué simplement en 4 minutes</h3>
-        <div style="text-align: center;">
-
     <!-- LIEN DE LA VIDÉO-->
       <figure class="video-wrapper-fixed">
         <iframe
@@ -84,8 +80,7 @@
       </figure>
 
     <!-- Description -->
-      <p id="video-desc" class="sr-only"><i>Nat Geo France, Tout comprendre sur : le système solaire, 16 juin 2019, YouTube.</i></p>
-      <p style="text-align: center; color: #ffffff; margin-top: 1rem; font-size: 1rem;">🎬 Documentaire sous-titré</p>
+      <p style="text-align: center; color: #ffffff; margin-top: 1rem; font-size: 1rem;">🎬<i>Nat Geo France, Tout comprendre sur : le système solaire, 16 juin 2019, YouTube.</i></p>
       </div>
     </div>
   </section>
@@ -158,16 +153,21 @@
 
     <!-- FILTRES -->
         <div class="planet-switch">
-          <label for="filter-rocky">Planètes rocheuses</label>
-          <label for="filter-gas">Planètes géantes</label>
+          <button type="button" class="filter-button active" data-filter="rocky">
+            Planètes rocheuses
+          </button>
+          
+          <button type="button" class="filter-button" data-filter="gas">
+            Planètes géantes
+          </button>
         </div>
 
     <!-- PLANÈTES ROCHEUSES -->
-        <div class="planet-grid rocky-grid">
+        <div class="rocky-grid">
           <article class="planet-card">
             <div class="planet-image">
-                <img src="assets/mercure.png" alt="La planète Mercure">
-              </div>
+              <img src="assets/mercure.png" alt="La planète Mercure">
+            </div>
             
             <div class="card-content">
               <p style="text-align:right;"><small>© Wikimedia Commons</small></p>
@@ -265,7 +265,7 @@
         </div>
          
     <!-- LES PLANÈTES GÉANTES-->
-        <div class="planet-grid gas-grid">
+        <div class="gas-grid">
           <article class="planet-card">
             <div class="card-content">
               <div class="planet-image">
@@ -473,31 +473,32 @@
       });
 
   <!-- BOUTON PLANÈTES -->
-      const filterButtons = document.querySelectorAll(".filter-button");
-      const rockyGrid = document.querySelector(".rocky-grid");
-      const gasGrid = document.querySelector(".gas-grid");
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".filter-button");
+        const rockyGrid = document.querySelector(".rocky-grid");
+        const gasGrid = document.querySelector(".gas-grid");
       
-      gasGrid.style.display = "none";
+        if (!rockyGrid || !gasGrid || buttons.length === 0) return;
       
-      filterButtons.forEach(function(button) {
-        button.addEventListener("click", function() {
-          
-          const filter = button.dataset.filter;
+        function showPlanets(type) {
+          rockyGrid.style.display = type === "rocky" ? "grid" : "none";
+          gasGrid.style.display = type === "gas" ? "grid" : "none";
 
-          if (filter === "rocky") {
-            rockyGrid.style.display = "grid";
-            gasGrid.style.display = "none";
-          } else {
-            rockyGrid.style.display = "none";
-            gasGrid.style.display = "grid";
-          }
-        
-          filterButtons.forEach(function(btn) {
-            btn.classList.remove("active");
+          buttons.forEach(function (button) {
+              button.classList.toggle(
+                  "active",
+                  button.dataset.filter === type
+              );
           });
-        
-          button.classList.add("active");
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          showPlanets(button.dataset.filter);
         });
+      });
+
+      showPlanets("rocky");
       });
     </script>
   </body>
