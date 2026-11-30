@@ -194,8 +194,8 @@ h3 {
 
     background:
         linear-gradient(
-            rgba(0, 0, 0, 0.35),
-            rgba(0, 0, 0, 0.40)
+            rgba(0, 0, 0, 0.40),
+            rgba(0, 0, 0, 0.45)
         ),
         url("assets/space.jpg") center / cover no-repeat;
 }
@@ -325,7 +325,7 @@ h3 {
 
     background:
         linear-gradient(
-            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.40),
             rgba(0, 0, 0, 0.40)
         ),
         url("assets/soleil.jpg") center / cover no-repeat;
@@ -916,6 +916,19 @@ details p {
         font-size: 0.8rem;
     }
 
+    .hero,
+    .soleil {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .soleil {
+        background-size: cover;
+        background-position: center;
+    }
+
     .planet-grid {
         gap: 18px;
     }
@@ -999,8 +1012,17 @@ details p {
         grid-template-columns: 1fr;
     }
 
+    .hero,
     .soleil {
-        padding: 70px 20px;
+        width: 100vw;
+        max-width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+    }
+
+    .soleil {
+        background-size: cover;
+        background-position: center;
     }
 
     .pluto-picture {
