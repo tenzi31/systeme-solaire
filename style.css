@@ -183,7 +183,9 @@ h3 {
 /* HERO */
 .hero {
     width: 100%;
-    min-height: 620px;
+    min-height: 100vh;
+    min-height: 100svh;
+    box-sizing: border box;
     margin: 0;
     padding: 100px 24px;
 
