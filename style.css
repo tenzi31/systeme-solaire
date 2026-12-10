@@ -285,6 +285,9 @@ h3 {
 .video-section {
     padding-top: 35px;
     padding-bottom: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .video-section h3 {
