@@ -494,6 +494,7 @@ h3 {
     justify-content: center;
     overflow: hidden;
     background: transparent;
+    flex-direction: column;
 }
 
 .planet-image img {
@@ -502,6 +503,18 @@ h3 {
     object-fit: contain;
     display: block;
     transition: transform 0.3s ease;
+}
+
+.planet-image figcaption {
+    text-align: right;
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 0.4rem;
+}
+
+.planet-image figcaption a {
+    color: inherit;
+    text-decoration: underline;
 }
 
 .planet-card:hover .planet-image img {
