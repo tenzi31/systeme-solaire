@@ -673,6 +673,19 @@ details p {
     font-size: 0.75rem;
 }
 
+.pluto .info-card .pluto-credit {
+    max-width: none;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: right;
+    margin: 8px 0 0;
+}
+
+.pluto-credit small {
+    color: #929aaa;
+    font-size: 0.75rem;
+}
+
 /* EXPLORER PLUS */
 .explore {
     padding-top: 80px;
